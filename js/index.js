@@ -88,6 +88,29 @@ popupBoxes.forEach(function(popupBox){
 	});
 });
 
-popupTableFormButton.addEventListener('click',function(e){
-	e.preventDefault();
+// Demo forms: validate, then show an honest demo note (no false success, no reload)
+document.querySelectorAll('form[data-demo-form]').forEach(function(form){
+	form.addEventListener('submit',function(e){
+		e.preventDefault();
+		let note = form.querySelector('.demo-form-note'),
+			invalid = null;
+		form.querySelectorAll('[required]').forEach(function(field){
+			let bad = !field.value.trim() ||
+				(field.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value.trim())) ||
+				(field.type === 'number' && Number(field.value) < 1);
+			field.classList.toggle('is-invalid', bad);
+			if(bad && !invalid) invalid = field;
+		});
+		note.hidden = false;
+		if(invalid){
+			note.textContent = 'Please complete the highlighted fields and try again.';
+			note.classList.add('is-error');
+			invalid.focus();
+			return;
+		}
+		note.classList.remove('is-error');
+		note.textContent = form.dataset.demoForm === 'booking'
+			? 'This is a design demo — on your live website this form sends bookings straight to your WhatsApp.'
+			: 'This is a design demo — on your live website this form sends messages straight to your WhatsApp.';
+	});
 });
