@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="description" content="FORNO is a fine dining restaurant and lounge serving wood-fired Italian-inspired cuisine, handcrafted pasta, dry-aged cuts and signature drinks. Reserve your table."/>
+	<meta name="viewport" content="width=device-width, initial-scale=1"/>
+	<meta name="keywords" content="FORNO, fine dining, restaurant, lounge, wood-fired, Italian cuisine, table reservation, London"/>
+	<meta name="author" content="FORNO Restaurant & Lounge" />
+	<title>FORNO | Fine Dining Restaurant & Lounge</title>
+	<link rel="icon" type="image/png" href="images/icon.png">
+	<link rel="stylesheet" href="css/all.min.css">
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<link rel="stylesheet" href="css/fonts.css">
+	<link rel="stylesheet" href="css/keyframes.css">
+	<link rel="stylesheet" href="css/global.css">
+	<link rel="stylesheet" href="css/index.css">
+	<link rel="stylesheet" href="css/index.responsive.css">
+</head>
+<body>
+	<nav class="navbar navbar-expand-lg py-3 position-fixed w-100">
+  <div class="container p-0">
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <div class="navbar-brand">
+    	<img src="images/logo.png" alt="logo">
+    </div>
+      <ul class="navbar-nav mb-2 mb-lg-0 d-none d-lg-flex">
+        <li class="nav-item">
+          <a class="nav-link active" onclick="updateActive(this);" href="#Home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" onclick="updateActive(this);" href="#AboutUs">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" onclick="updateActive(this);" href="#OurStory">Our Story</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" onclick="updateActive(this);" href="#SpecialDish">Special Dish</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" onclick="updateActive(this);" href="#Menu">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" onclick="updateActive(this);" href="#OurChefs">Our Chefs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" onclick="updateActive(this);" href="#ContactUs">Contact Us</a>
+        </li>
+      </ul>
+      <div class="animatingLines" onclick="openPopup('nav');">
+      	<span></span>
+      	<span></span>
+      	<span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="popup nav-popup" data-popup-name="nav" onclick="closePopup('nav');">
+		<div class="popupBox py-5 px-4">
+			<i class="fa-regular fa-circle-xmark close" onclick="closePopup('nav');"></i>
+			<div class="container">
+				<div class="logo w-100"><img src="images/logo.png" alt="logo" class="d-block"></div>
+				<div class="sidebar my-4 w-100"><img src="images/sidebar-image.jpg" alt="sidebar" class="img-fluid rounded-circle"></div>
+				<ul class="navbar-nav mb-2 mb-sm-0">
+
+			    </ul>
+			    <h2 class="h1 mt-3 mb-2">Visit Us</h2>
+			    <p><i class="fa-solid fa-location-dot"></i>FORNO Square, London 9578, UK</p>
+			    <p><i class="fa-regular fa-clock"></i> Daily : 8.00 am to 10.00 pm</p>
+			    <p class="mb-4"><i class="fa-regular fa-envelope"></i> booking@forno.com</p>
+			    <div class="square mb-4"></div>
+			    <p class="fw-bold book mb-0">Booking Request</p>
+			    <a class="phone text-decoration-none" href="tel:+442079460958">+44 20 7946 0958</a>
+			</div>
+		</div>
+	</div>
+
+	<header id="Home">
+		<div id="sc_carousel">
+			<div class="sc_carousel-inner">
+
+			<div class="sc-carousel-item text-center active show vh-100" data-item-index="1">
+				<div class="title mb-4">
+					<h6>DELIGHTFUL EXPERIENCE</h6>
+					<img src="images/separator.svg" alt="separator, title img">
+				</div>
+				<h2 class="h1">Flavors Inspired By<br>The Seasons</h2>
+				<p class="mb-4 mb-lg-5">Come with family & feel the joy of mouthwatering food</p>
+				<div class="buttons">
+				<a class="button btn text-decoration-none" href="#Menu"><span class="position-relative">VIEW OUR MENU</span></a></div>
+			</div>
+			<div class="sc-carousel-item text-center vh-100" data-item-index="2">
+				<div class="title mb-4">
+					<h6>AMAZING & EXQUISITE</h6>
+					<img src="images/separator.svg" alt="separator, title img">
+				</div>
+				<h2 class="h1">Where Every Flavor<br>Tells A Story</h2>
+				<p class="mb-4 mb-lg-5">Come with family & feel the joy of mouthwatering food</p>
+				<div class="buttons">
+				<a class="button btn text-decoration-none" href="#Menu"><span class="position-relative">VIEW OUR MENU</span></a></div>
+			</div>
+			<div class="sc-carousel-item text-center vh-100" data-item-index="3">
+				<div class="title mb-4">
+					<h6>TRADITIONAL & HYGIENIC</h6>
+					<img src="images/separator.svg" alt="separator, title img">
+				</div>
+				<h2 class="h1">For The Love Of<br>Exceptional Food</h2>
+				<p class="mb-4 mb-lg-5">Come with family & feel the joy of mouthwatering food</p>
+				<div class="buttons">
+				<a class="button btn text-decoration-none" href="#Menu"><span class="position-relative">VIEW OUR MENU</span></a></div>
+			</div>
+		</div>
+
+			<button class="prev"><i class="fa-solid fa-chevron-left"></i></button>
+				<button class="next"><i class="fa-solid fa-chevron-right"></i></button>
+			<ul class="circle-indicators list-unstyled d-flex column-gap-2">
+				<li class="active rounded-circle" data-index="1"></li>
+				<li class="rounded-circle" data-index="2"></li>
+				<li class="rounded-circle" data-index="3"></li>
+			</ul>
+			<div class="BookTable">
+				<div class="square-rotate" onclick="openPopup('table');"></div>
+				<div class="book-table-button py-lg-2" onclick="openPopup('table');">
+					<img src="images/book-icon-1.png" class="mt-1 mt-lg-0" alt="booking">
+					<p class="mb-0">BOOK A<br> TABLE</p>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<section id="AboutUs" class="py-5 text-center">
+		<div class="title mt-4 mb-3 text-center">
+					<h6 class="pt-2">FLAVORS FOR ROYALTY</h6>
+					<img src="images/separator.svg" alt="separator, title img">
+				</div>
+				<div class="right"><img src="images/bg-1.png" alt="bg"></div>
+				<div class="left"><img src="images/bg-2.png" alt="bg"></div>
+				<div class="container">
+					<h2 class="h1 mb-3">We Offer Top Notch</h2>
+					<p>From slow mornings to late evenings, every plate at FORNO is built around fire, seasonality and craft — hand-rolled pasta, dry-aged cuts from our own ageing room, and produce chosen at the market each dawn. This is dining the way it was meant to be: unhurried, generous and unforgettable.</p>
+						<div class="row">
+
+							<div class="col-lg-4 col-md-6 part">
+								<div class="item">
+									<div class="product mb-2 mb-xl-3">
+										<div class="product-item p-5">
+											<img src="images/offer-image-1.jpg" alt="offer">
+										</div>
+									</div>
+									<h3>Breakfast</h3>
+										<a class="text-decoration-none pb-1" href="#Menu">VIEW MENU</a>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 part">
+								<div class="item">
+									
+									<div class="product mb-2 mb-xl-3">
+										<div class="product-item p-5">
+											<img src="images/offer-image-2.jpg" alt="offer">
+										</div>
+									</div>
+									<h3>Appetizers</h3>
+										<a class="text-decoration-none pb-1" href="#Menu">VIEW MENU</a>
+								</div>
+							</div>
+							<div class="col-lg-4 part">
+								<div class="item">
+									<div class="product mb-2 mb-xl-3">
+										<div class="product-item p-5">
+											<img src="images/offer-image-3.jpg" alt="offer">
+										</div>
+									</div>
+										<h3>Drinks</h3>
+										<a class="text-decoration-none pb-1" href="#Menu">VIEW MENU</a>
+								</div>
+							</div>
+						</div>
+						
+					</div>
+	</section>
+
+
+	<section id="OurStory" class="py-md-5 pt-5">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-6 part mb-5 mb-md-0">
+					<div class="item">
+						<div class="title my-4 mb-3 text-center">
+							<h6>OUR STORY</h6>
+							<img src="images/separator.svg" alt="separator, title img">
+						</div>
+						<h2 class="h1 text-center">Every Flavor Tells<br>A Story</h2>
+						<p class="text-center story-text">FORNO began with a single wood-fired oven and a simple belief: that great food needs nothing more than honest ingredients, patient technique and fire. Our chefs still roll every sheet of pasta by hand each morning, age our beef in-house for up to forty-five days, and finish dishes over cherry-wood embers the way the old trattorias of Emilia-Romagna taught us. Every flavor on the table carries that story — of craft, of family, and of meals worth remembering.</p>
+						<p class="mb-0 text-center fw-bolder head">Book Through Call</p>
+						<a class="mb-4 phone text-decoration-none" href="tel:+442079460958">+44 20 7946 0958</a>
+						<a class="button btn text-decoration-none mb-lg-4 mb-0"><span class="position-relative">Read More</span></a>
+					</div>
+				</div>
+				<div class="col-md-6 part mb-5 mb-md-0">
+					<div class="item">
+						<div class="bg-img">
+							<div class="right-img">
+								<img src="images/badge-1.png" alt="badge">
+								<img src="images/badge-1-bg.png" class="animate-right" alt="badge-1-bg">
+							</div>
+							<img src="images/image-1.jpg" alt="image-1" class="bg-story">
+							<div class="left-img-div">
+								<div class="left-img">
+									<img src="images/image-2.jpg" alt="image-2">
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	<section id="SpecialDish">
+		<div class="row">
+			<div class="col-md-6 part part12 vh-100">
+				<div class="item">
+					
+				</div>
+			</div>
+			<div class="col-md-6 part part21 pt-0 vh-lg-100">
+				<div class="item">
+					<div class="item-moving">
+						<img src="images/badge-2.png" alt="badge FORNO product">
+					</div>
+					<div class="title my-4 mb-3">
+						<h6>SPECIAL DISH</h6>
+						<img src="images/separator.svg" alt="separator, title img">
+					</div>
+					<h2 class="h1">Truffle Glazed Prime Ribeye</h2>
+					<p>35-day dry-aged prime beef roasted over cherry wood embers, finished with Périgord black truffle emulsion, charred cipollini onions, and smoked rosemary sea salt.</p>
+					<div class="prices d-flex column-gap-3 mb-4">
+						<h5 class="text-decoration-line-through mb-0"><small>$54.00</small></h5><h5 class="mb-0">$38.00</h5>
+					</div>
+					<a class="button btn text-decoration-none" href="#Menu"><span class="position-relative">VIEW ALL MENU</span></a>
+				</div>
+				</div>
+
+			</div>
+	</section>
+
+	<section id="Menu" class="py-5 text-center">
+		<div class="right-img"><img src="images/bg-6.png" alt="bg-6.png"></div>
+		<div class="left-img"><img src="images/bg-5.png" alt="bg-5.png"></div>
+		<div class="container mb-md-5 mb-lg-4">
+			<div class="title my-4 mb-3">
+					<h6>SPECIAL SELECTION</h6>
+					<img src="images/separator.svg" alt="separator, title img">
+				</div>
+				
+					<h2 class="h1">FORNO Signature Menu</h2>
+					<div class="table-responsive">
+					<ul class="list-unstyled d-flex column-gap-4 productsTypes mb-xl-5">
+						<li class="indicator-li active "data-type-name="BreakFast" data-tab-index="0" onclick="updateActive(this); showProducts(this);">Breakfast</li>
+						<li class="square"></li>
+						<li class="indicator-li" data-type-name="Lunch" data-tab-index="1" onclick="updateActive(this); showProducts(this);">Lunch</li>
+						<li class="square"></li>
+						<li class="indicator-li" data-type-name="Dinner" data-tab-index="2" onclick="updateActive(this); showProducts(this);">Dinner</li>
+						<li class="square"></li>
+						<li class="indicator-li" data-type-name="Drinks" data-tab-index="3" onclick="updateActive(this); showProducts(this);">Drinks</li>
+					</ul>
+					</div>
+					<div class="content">
+					<div class="row">						
+						<div class="col-md-6 part part1" data-product-type="">
+							<div class="item product-content">
+							
+							</div>
+						</div>
+
+						<div class="col-md-6 part part2" data-product-type="">
+							<div class="item product-content">
+							
+							</div>
+						</div>
+					</div>
+						
+				</div>
+		</div>
+	</section>
+
+ 	<section id="OurChefs" class="pt-xl-5 text-center">
+		<div class="container">
+			<div class="title mt-4 mb-3">
+					<h6>EXPERIENCED TEAM</h6>
+					<img src="images/separator.svg" alt="separator, title img">
+				</div>
+				<div class="content">
+					<h2 class="h1 mb-4">Meet Our Chefs</h2>
+					<div class="row">
+						<div class="col-sm-6 part col-md-4 mb-1 mb-lg-0">
+							<div class="item">
+								<div class="image">
+									<img src="images/chef-1.jpg" alt="chef-1.jpg">
+									<ul class="list-unstyled d-flex column-gap-3">
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-facebook-f"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-x-twitter"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-instagram"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-linkedin-in"></i></a></li>
+									</ul>
+								</div>
+								<h4 class="mt-3">Matteo Rossini</h4>
+								<p class="name mb-2">EXECUTIVE CHEF</p>
+								<p class="chef-bio">Acclaimed culinary visionary trained in Modena, perfecting wood-fired artisan gastronomy.</p>
+							</div>
+						</div>
+
+						<div class="col-sm-6 part col-md-4 mb-1 mb-lg-0">
+							<div class="item">
+								<div class="image">
+									<img src="images/chef-2.jpg" alt="chef-2.jpg">
+									<ul class="list-unstyled d-flex column-gap-3">
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-facebook-f"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-x-twitter"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-instagram"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-linkedin-in"></i></a></li>
+									</ul>
+								</div>
+								<h4 class="mt-3">Alessandro Vieri</h4>
+								<p class="name mb-2">CHEF DE CUISINE</p>
+								<p class="chef-bio">Specialist in authentic handmade pasta traditions and dry-aged Florentine prime cuts.</p>
+							</div>
+						</div>
+
+						<div class="part col-md-4">
+							<div class="item">
+								<div class="image">
+									<img src="images/chef-3.png" alt="chef-3.png">
+									<ul class="list-unstyled d-flex column-gap-3">
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-facebook-f"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-x-twitter"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-instagram"></i></a></li>
+										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-linkedin-in"></i></a></li>
+									</ul>
+								</div>
+								<h4 class="mt-3">Lorenzo Bianchi</h4>
+								<p class="name mb-2">MASTER PASTRY CHEF</p>
+								<p class="chef-bio">Artisan chocolatier crafting unforgettable sweet finishes and rustic Italian pastries.</p>
+							</div>
+						</div>
+
+					</div>
+				</div>
+		</div>
+	</section>
+ 
+	<section id="ContactUs" class="pb-5">
+		<div class="container">
+		<div class="content">
+			<form action="" class="py-5">
+				<div class="form-logo mb-3">
+					<img src="images/logo.png" alt="logo" class="img-fluid">
+				</div>
+				<p><i class="fa-solid fa-location-dot"></i>FORNO Square, London 9578, UK</p>
+			    <p><i class="fa-regular fa-clock"></i> Daily : 8.00 am to 10.00 pm</p>
+			    <p class="mb-4"><i class="fa-regular fa-envelope"></i> booking@forno.com</p>
+			    <ul class="list-unstyled d-flex column-gap-2 mb-2">
+			    <li class="square mb-4"></li>
+			    <li class="square mb-4"></li>
+			    <li class="square mb-4"></li>
+			    </ul>
+			    	<div class="row input_group">
+			    		<div class="col-md-6 mb-4">
+			    	<input type="text" placeholder="Name..." class="input form-control">
+			    		</div>
+			    		<div class="col-md-6 mb-4">
+			    			<input type="text" placeholder="Email..." class="input form-control">
+			    		</div>
+			    	</div>
+			    	
+			    <textarea placeholder="Message..." rows="5" class="input form-control"></textarea>
+			    <button class="button w-100 btn text-decoration-none"><span class="position-relative">Send Message</span></button>
+			</form>
+			<footer>
+				<p class="mb-2 mt-5">&#169; 2026 FORNO Restaurant & Lounge. All Rights Reserved</p>
+			</footer>
+		</div>
+		</div>
+	</section> 
+ 
+<div class="popup" data-popup-name="product" onclick="closePopup('product');">
+	<div class="box rounded-3">
+		<i class="fa-regular fa-circle-xmark close" onclick="closePopup('product');"></i>
+	<div class="container">
+		<div class="head">
+			<div class="title mb-3 text-center">
+					<h6>SPECIAL SELECTION</h6>
+					<img src="images/separator.svg" alt="separator, title img">
+				</div>
+				
+		</div>
+		
+				<div class="body">
+				</div>
+	</div>		
+	</div>
+</div>
+
+<div class="popup" data-popup-name="table" onclick="closePopup('table');">
+	<div class="box rounded-3">
+		<i class="fa-regular fa-circle-xmark close" onclick="closePopup('table');"></i>
+	<div class="container">
+		<div class="head">
+			<div class="title mb-3 text-center">
+					<h6>RESERVATION</h6>
+					<img src="images/separator.svg" alt="separator, title img">
+				</div>
+				
+		</div>
+		
+				<div class="body">
+					<h2 class="text-center mb-4">Book A Table</h2>
+					<p class="text-center">We are open every day; Sunday evenings we close early. Online reservations are free of charge and your card details are held securely — nothing is charged when you book. Please note that confirmed bookings are non-refundable.</p>
+					<p class="text-center mb-5">Booking request <a href="tel:+442079460958">+44 20 7946 0958</a> or complete the reservation form below</p>
+
+					<form action="">
+						<div class="row input_group">
+			    		<div class="col-md-6 mb-4">
+			    	<input type="text" name="name" placeholder="Reservation Name..." class="input form-control">
+			    		</div>
+			    		<div class="col-md-6 mb-4">
+			    			<input type="text" name="phone" placeholder="Phone Number..." class="input form-control">
+			    		</div>
+			    	</div>
+
+			    	<div class="row input_group">
+			    		<div class="col-md-6 mb-4">
+			    	<input type="number" min="1" placeholder="Seats..." class="input form-control">
+			    		</div>
+			    		<div class="col-md-6 mb-4">
+			    			<input type="datetime-local" class="input form-control">
+			    		</div>
+			    	</div>
+			    	
+			    <textarea placeholder="Notes Message..." rows="5" class="input form-control"></textarea>
+			    <button class="button btn text-decoration-none"><span class="position-relative">Book A Table</span></button>
+					</form>
+				</div>
+	</div>		
+	</div>
+</div>
+	<div class="loadingPage d-flex flex-column row-gap-4">
+		<div class="circle-loading rounded-circle"></div>
+		<div class="text-letters">
+			<span data-letter-name="F">F</span>
+			<span data-letter-name="O">O</span>
+			<span data-letter-name="R">R</span>
+			<span data-letter-name="N">N</span>
+			<span data-letter-name="O">O</span>
+		</div>
+	</div>
+
+	<script src="js/menu.js"></script>
+	<script src="js/function.js"></script>
+	<script src="js/index.js"></script>
+</body>
+</html>
