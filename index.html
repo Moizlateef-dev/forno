@@ -194,7 +194,7 @@
 						<p class="text-center story-text">FORNO began with a single wood-fired oven and a simple belief: that great food needs nothing more than honest ingredients, patient technique and fire. Our chefs still roll every sheet of pasta by hand each morning, age our beef in-house for up to forty-five days, and finish dishes over cherry-wood embers the way the old trattorias of Emilia-Romagna taught us. Every flavor on the table carries that story — of craft, of family, and of meals worth remembering.</p>
 						<p class="mb-0 text-center fw-bolder head">Book Through Call</p>
 						<a class="mb-4 phone text-decoration-none" href="tel:+442079460958">+44 20 7946 0958</a>
-						<a class="button btn text-decoration-none mb-lg-4 mb-0"><span class="position-relative">Read More</span></a>
+						<a class="button btn text-decoration-none mb-lg-4 mb-0" href="#Menu"><span class="position-relative">Read More</span></a>
 					</div>
 				</div>
 				<div class="col-md-6 part mb-5 mb-md-0">
@@ -300,10 +300,10 @@
 								<div class="image">
 									<img src="images/chef-1.jpg" alt="chef-1.jpg">
 									<ul class="list-unstyled d-flex column-gap-3">
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-facebook-f"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-x-twitter"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-instagram"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-linkedin-in"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="Facebook" style="cursor:default"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="X (Twitter)" style="cursor:default"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="Instagram" style="cursor:default"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="LinkedIn" style="cursor:default"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
 									</ul>
 								</div>
 								<h4 class="mt-3">Matteo Rossini</h4>
@@ -317,10 +317,10 @@
 								<div class="image">
 									<img src="images/chef-2.jpg" alt="chef-2.jpg">
 									<ul class="list-unstyled d-flex column-gap-3">
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-facebook-f"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-x-twitter"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-instagram"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-linkedin-in"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="Facebook" style="cursor:default"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="X (Twitter)" style="cursor:default"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="Instagram" style="cursor:default"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="LinkedIn" style="cursor:default"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
 									</ul>
 								</div>
 								<h4 class="mt-3">Alessandro Vieri</h4>
@@ -334,10 +334,10 @@
 								<div class="image">
 									<img src="images/chef-3.png" alt="chef-3.png">
 									<ul class="list-unstyled d-flex column-gap-3">
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-facebook-f"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-x-twitter"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-instagram"></i></a></li>
-										<li><a href="#" class="text-decoration-none"><i class="fa-brands fa-linkedin-in"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="Facebook" style="cursor:default"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="X (Twitter)" style="cursor:default"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="Instagram" style="cursor:default"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+										<li><a class="text-decoration-none" role="img" aria-label="LinkedIn" style="cursor:default"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
 									</ul>
 								</div>
 								<h4 class="mt-3">Lorenzo Bianchi</h4>
@@ -354,7 +354,7 @@
 	<section id="ContactUs" class="pb-5">
 		<div class="container">
 		<div class="content">
-			<form action="" class="py-5">
+			<form class="py-5 demo-form" data-demo-form="message" novalidate>
 				<div class="form-logo mb-3">
 					<img src="images/logo.png" alt="logo" class="img-fluid">
 				</div>
@@ -368,18 +368,20 @@
 			    </ul>
 			    	<div class="row input_group">
 			    		<div class="col-md-6 mb-4">
-			    	<input type="text" placeholder="Name..." class="input form-control">
+			    	<input type="text" name="name" placeholder="Name..." class="input form-control" required autocomplete="name">
 			    		</div>
 			    		<div class="col-md-6 mb-4">
-			    			<input type="text" placeholder="Email..." class="input form-control">
+			    			<input type="email" name="email" placeholder="Email..." class="input form-control" required autocomplete="email">
 			    		</div>
 			    	</div>
 			    	
-			    <textarea placeholder="Message..." rows="5" class="input form-control"></textarea>
-			    <button class="button w-100 btn text-decoration-none"><span class="position-relative">Send Message</span></button>
+			    <textarea name="message" placeholder="Message..." rows="5" class="input form-control" required></textarea>
+			    <button type="submit" class="button w-100 btn text-decoration-none"><span class="position-relative">Send Message</span></button>
+			    <p class="demo-form-note" role="status" aria-live="polite" hidden></p>
 			</form>
 			<footer>
 				<p class="mb-2 mt-5">&#169; 2026 FORNO Restaurant & Lounge. All Rights Reserved</p>
+				<p class="demo-label">Demo website — design sample</p>
 			</footer>
 		</div>
 		</div>
@@ -417,30 +419,31 @@
 		
 				<div class="body">
 					<h2 class="text-center mb-4">Book A Table</h2>
-					<p class="text-center">We are open every day; Sunday evenings we close early. Online reservations are free of charge and your card details are held securely — nothing is charged when you book. Please note that confirmed bookings are non-refundable.</p>
+					<p class="text-center">We are open every day; Sunday evenings we close early. Reserving a table takes a moment — tell us your name, party size and preferred time, and we will take care of the rest.</p>
 					<p class="text-center mb-5">Booking request <a href="tel:+442079460958">+44 20 7946 0958</a> or complete the reservation form below</p>
 
-					<form action="">
+					<form class="demo-form" data-demo-form="booking" novalidate>
 						<div class="row input_group">
 			    		<div class="col-md-6 mb-4">
-			    	<input type="text" name="name" placeholder="Reservation Name..." class="input form-control">
+			    	<input type="text" name="name" placeholder="Reservation Name..." class="input form-control" required autocomplete="name">
 			    		</div>
 			    		<div class="col-md-6 mb-4">
-			    			<input type="text" name="phone" placeholder="Phone Number..." class="input form-control">
+			    			<input type="tel" name="phone" placeholder="Phone Number..." class="input form-control" required autocomplete="tel">
 			    		</div>
 			    	</div>
 
 			    	<div class="row input_group">
 			    		<div class="col-md-6 mb-4">
-			    	<input type="number" min="1" placeholder="Seats..." class="input form-control">
+			    	<input type="number" name="seats" min="1" placeholder="Seats..." class="input form-control" required>
 			    		</div>
 			    		<div class="col-md-6 mb-4">
-			    			<input type="datetime-local" class="input form-control">
+			    			<input type="datetime-local" name="datetime" class="input form-control" required>
 			    		</div>
 			    	</div>
 			    	
-			    <textarea placeholder="Notes Message..." rows="5" class="input form-control"></textarea>
-			    <button class="button btn text-decoration-none"><span class="position-relative">Book A Table</span></button>
+			    <textarea name="notes" placeholder="Notes Message..." rows="5" class="input form-control"></textarea>
+			    <button type="submit" class="button btn text-decoration-none"><span class="position-relative">Book A Table</span></button>
+					<p class="demo-form-note" role="status" aria-live="polite" hidden></p>
 					</form>
 				</div>
 	</div>		
